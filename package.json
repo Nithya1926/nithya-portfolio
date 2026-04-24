@@ -1,0 +1,10 @@
+{
+  "name": "nithya-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium UI/UX portfolio with a lightweight Node backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
